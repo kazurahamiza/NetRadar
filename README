@@ -1,0 +1,11 @@
+# NetRadar
+
+A standalone, zero-bloat dark-mode Win32 C++ LAN & latency radar.
+
+## Features
+- **Live Ping & Jitter Graph:** Pings the target IP (`1.1.1.1` by default) every second via native `IcmpSendEcho` with min/max/jitter tracking.
+- **Active Connections Table:** Polls `GetExtendedTcpTable` and maps live remote connections directly to running `.exe` process names and PIDs.
+- **Zero External Dependencies:** Built purely on native Windows APIs (`iphlpapi`, `ws2_32`, `psapi`, `user32`, `gdi32`).
+
+## Build
+Run `Build_NetRadar.bat` with MSVC Build Tools / Visual Studio installed.
